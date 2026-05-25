@@ -1,0 +1,6 @@
+{
+  "name": "PUBLIC_TRANCE",
+  "description": "A global real-time public walkie-talkie live voice broadcasting app with dynamic push-to-talk, neon design, and automatic re-connections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
